@@ -1,0 +1,6 @@
+target/
+.vercel/
+supabase/.temp/
+.env
+.env.*
+!.env.example

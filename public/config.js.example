@@ -1,0 +1,5 @@
+// Duplikasi file ini menjadi config.js. Publishable key aman untuk browser jika RLS aktif.
+window.RBG_CONFIG = {
+  supabaseUrl: "https://PROJECT_REF.supabase.co",
+  supabasePublishableKey: "sb_publishable_REPLACE_ME"
+};

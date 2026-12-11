@@ -1,0 +1,14 @@
+{
+  "name": "majujayafarm-egg",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check:config": "node scripts/check-config.mjs",
+    "build": "node scripts/write-config.mjs",
+    "check:rust": "cargo +stable-x86_64-pc-windows-gnu check --locked",
+    "build:rust": "cargo +stable-x86_64-pc-windows-gnu build --locked",
+    "dev": "vercel dev",
+    "deploy:prod": "vercel deploy --prod"
+  }
+}

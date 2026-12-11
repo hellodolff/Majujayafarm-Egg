@@ -1,0 +1,10 @@
+target/
+.vercel/
+supabase/.temp/
+public/config.js
+.env
+.env.*
+!.env.example
+
+.vercel
+.env*
